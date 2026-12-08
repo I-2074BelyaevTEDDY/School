@@ -46,10 +46,21 @@
             radioButton1 = new RadioButton();
             dateTimePicker1 = new DateTimePicker();
             dgvStudents = new DataGridView();
+            groupBox3 = new GroupBox();
+            button4 = new Button();
+            textBox8 = new TextBox();
+            label1 = new Label();
+            txtFind = new Button();
+            button5 = new Button();
+            button6 = new Button();
+            button7 = new Button();
+            button8 = new Button();
+            textBox9 = new TextBox();
             groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvStudents).BeginInit();
+            groupBox3.SuspendLayout();
             SuspendLayout();
             // 
             // textBox1
@@ -154,6 +165,7 @@
             button2.TabIndex = 12;
             button2.Text = "Save";
             button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
             // 
             // button3
             // 
@@ -184,7 +196,7 @@
             groupBox2.ForeColor = Color.Black;
             groupBox2.Location = new Point(12, 12);
             groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(579, 483);
+            groupBox2.Size = new Size(573, 483);
             groupBox2.TabIndex = 18;
             groupBox2.TabStop = false;
             groupBox2.Text = "Student";
@@ -200,12 +212,17 @@
             // 
             // groupBox1
             // 
+            groupBox1.Controls.Add(textBox9);
+            groupBox1.Controls.Add(button8);
+            groupBox1.Controls.Add(button7);
+            groupBox1.Controls.Add(button6);
+            groupBox1.Controls.Add(button5);
             groupBox1.Controls.Add(button1);
             groupBox1.Controls.Add(button3);
             groupBox1.Controls.Add(button2);
             groupBox1.Location = new Point(0, 305);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(579, 178);
+            groupBox1.Size = new Size(567, 178);
             groupBox1.TabIndex = 20;
             groupBox1.TabStop = false;
             groupBox1.Text = "Actions";
@@ -247,18 +264,115 @@
             // 
             dgvStudents.BackgroundColor = Color.FromArgb(64, 64, 64);
             dgvStudents.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvStudents.Location = new Point(597, 12);
+            dgvStudents.Location = new Point(0, 62);
             dgvStudents.Name = "dgvStudents";
-            dgvStudents.Size = new Size(516, 483);
+            dgvStudents.Size = new Size(517, 424);
             dgvStudents.TabIndex = 19;
+            // 
+            // groupBox3
+            // 
+            groupBox3.Controls.Add(button4);
+            groupBox3.Controls.Add(textBox8);
+            groupBox3.Controls.Add(label1);
+            groupBox3.Controls.Add(txtFind);
+            groupBox3.Controls.Add(dgvStudents);
+            groupBox3.Font = new Font("Segoe UI Black", 12F, FontStyle.Bold, GraphicsUnit.Point, 204);
+            groupBox3.Location = new Point(591, 3);
+            groupBox3.Name = "groupBox3";
+            groupBox3.Size = new Size(517, 492);
+            groupBox3.TabIndex = 20;
+            groupBox3.TabStop = false;
+            groupBox3.Text = "Table";
+            // 
+            // button4
+            // 
+            button4.Location = new Point(412, 24);
+            button4.Name = "button4";
+            button4.Size = new Size(99, 30);
+            button4.TabIndex = 24;
+            button4.Text = "Refreash";
+            button4.UseVisualStyleBackColor = true;
+            button4.Click += button4_Click;
+            // 
+            // textBox8
+            // 
+            textBox8.Location = new Point(92, 24);
+            textBox8.Multiline = true;
+            textBox8.Name = "textBox8";
+            textBox8.Size = new Size(233, 30);
+            textBox8.TabIndex = 23;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(24, 29);
+            label1.Name = "label1";
+            label1.Size = new Size(62, 21);
+            label1.TabIndex = 22;
+            label1.Text = "Search";
+            label1.Click += label1_Click;
+            // 
+            // txtFind
+            // 
+            txtFind.Location = new Point(331, 24);
+            txtFind.Name = "txtFind";
+            txtFind.Size = new Size(75, 30);
+            txtFind.TabIndex = 21;
+            txtFind.Text = "Find";
+            txtFind.UseVisualStyleBackColor = true;
+            txtFind.Click += button5_Click;
+            // 
+            // button5
+            // 
+            button5.Location = new Point(441, 58);
+            button5.Name = "button5";
+            button5.Size = new Size(66, 43);
+            button5.TabIndex = 14;
+            button5.Text = "->>";
+            button5.UseVisualStyleBackColor = true;
+            // 
+            // button6
+            // 
+            button6.Location = new Point(379, 58);
+            button6.Name = "button6";
+            button6.Size = new Size(56, 43);
+            button6.TabIndex = 15;
+            button6.Text = "->";
+            button6.UseVisualStyleBackColor = true;
+            // 
+            // button7
+            // 
+            button7.Location = new Point(85, 58);
+            button7.Name = "button7";
+            button7.Size = new Size(58, 43);
+            button7.TabIndex = 16;
+            button7.Text = "<-";
+            button7.UseVisualStyleBackColor = true;
+            // 
+            // button8
+            // 
+            button8.Location = new Point(23, 58);
+            button8.Name = "button8";
+            button8.Size = new Size(56, 43);
+            button8.TabIndex = 17;
+            button8.Text = "<<-";
+            button8.UseVisualStyleBackColor = true;
+            // 
+            // textBox9
+            // 
+            textBox9.Location = new Point(149, 58);
+            textBox9.Multiline = true;
+            textBox9.Name = "textBox9";
+            textBox9.Size = new Size(224, 43);
+            textBox9.TabIndex = 18;
             // 
             // FormDataSchool
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(224, 224, 224);
-            ClientSize = new Size(1200, 507);
-            Controls.Add(dgvStudents);
+            ClientSize = new Size(1120, 507);
+            Controls.Add(groupBox3);
             Controls.Add(groupBox2);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             Name = "FormDataSchool";
@@ -268,7 +382,10 @@
             groupBox2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             groupBox1.ResumeLayout(false);
+            groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dgvStudents).EndInit();
+            groupBox3.ResumeLayout(false);
+            groupBox3.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -292,5 +409,15 @@
         private GroupBox groupBox1;
         private DataGridView dgvStudents;
         private PictureBox pictureBox1;
+        private GroupBox groupBox3;
+        private TextBox textBox8;
+        private Label label1;
+        private Button txtFind;
+        private Button button4;
+        private Button button8;
+        private Button button7;
+        private Button button6;
+        private Button button5;
+        private TextBox textBox9;
     }
 }
